@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Secrets
+secrets/bot_token.txt
+secrets/owner_id.txt
+.env

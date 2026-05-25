@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: dudebot
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+    secrets:
+      - bot_token
+      - owner_id
+
+secrets:
+  bot_token:
+    file: ./secrets/bot_token.txt
+  owner_id:
+    file: ./secrets/owner_id.txt
